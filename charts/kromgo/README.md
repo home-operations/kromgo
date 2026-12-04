@@ -26,7 +26,7 @@ ConfigMap. Expose the gallery with either `ingress` or a Gateway API `httpRoute`
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | home-operations | <contact@home-operations.com> |  |
 
