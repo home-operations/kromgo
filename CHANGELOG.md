@@ -1,5 +1,53 @@
 # Changelog
 
+## [0.16.5](https://github.com/home-operations/kromgo/compare/0.16.4...0.16.5) (2026-12-05)
+
+
+### Continuous Integration
+
+* **release:** compress image layers with zstd ([2f28c5e](https://github.com/home-operations/kromgo/commit/2f28c5ef0986d390a472380d65dc087d8ad013c6))
+
+
+### Miscellaneous Chores
+
+* **github-action:** update action jdx/mise-action (v5.2.10 → v5.3.0) ([#522](https://github.com/home-operations/kromgo/issues/522)) ([cd8bc8e](https://github.com/home-operations/kromgo/commit/cd8bc8ed8360f8b47ef3aa559cf27d2e14e10233))
+* **github-action:** update action jdx/mise-action (v5.2.7 → v5.2.8) ([#508](https://github.com/home-operations/kromgo/issues/508)) ([235ce1a](https://github.com/home-operations/kromgo/commit/235ce1a4dd9f36cb9888e8e03a91269b795acb88))
+* **github-action:** update action jdx/mise-action (v5.2.8 → v5.2.9) ([#517](https://github.com/home-operations/kromgo/issues/517)) ([0e14e78](https://github.com/home-operations/kromgo/commit/0e14e787df76d40e91509c07d4932af543835a2b))
+* **github-action:** update action jdx/mise-action (v5.3.0 → v5.4.0) ([#535](https://github.com/home-operations/kromgo/issues/535)) ([0f2a880](https://github.com/home-operations/kromgo/commit/0f2a880c84c8a1969455c590354cd09f62bfdbe4))
+* **github-action:** update action zizmorcore/zizmor-action (v0.8.1 → v0.9.2) ([#524](https://github.com/home-operations/kromgo/issues/524)) ([f221c9f](https://github.com/home-operations/kromgo/commit/f221c9f5b5eb5bcb7341331a0ae2d32d2ccc0c2c))
+* **github-action:** update github-actions ([#519](https://github.com/home-operations/kromgo/issues/519)) ([cc2e293](https://github.com/home-operations/kromgo/commit/cc2e293123c4c809f579e85997f6d4393a3a5608))
+* **github-action:** update github-actions ([#541](https://github.com/home-operations/kromgo/issues/541)) ([8ec5527](https://github.com/home-operations/kromgo/commit/8ec5527783256202247026d81d85b87783248363))
+* **github-release:** update release helm-unittest/helm-unittest (v1.2.1 → v1.3.0) ([#530](https://github.com/home-operations/kromgo/issues/530)) ([7364515](https://github.com/home-operations/kromgo/commit/7364515f6830efde665d233cf78041a64ea67cd4))
+* **go:** update module cel.dev/cel-go (v0.33.2 → v0.33.4) ([#514](https://github.com/home-operations/kromgo/issues/514)) ([500ee41](https://github.com/home-operations/kromgo/commit/500ee4149a79d552636854a7df03e47f207c82fd))
+* **mise:** install oxfmt from GitHub releases ([#513](https://github.com/home-operations/kromgo/issues/513)) ([50b1632](https://github.com/home-operations/kromgo/commit/50b16327a061063641842da9e688877558622100))
+* **mise:** update mise tools ([#525](https://github.com/home-operations/kromgo/issues/525)) ([418d0bf](https://github.com/home-operations/kromgo/commit/418d0bffa93dcd66036e7b5a1451ebc8ce14d109))
+* **mise:** update tool cosign (3.1.4 → 3.1.5) ([#529](https://github.com/home-operations/kromgo/issues/529)) ([43ae337](https://github.com/home-operations/kromgo/commit/43ae3371ffbacfe25572c9dd8f7b8038cd700250))
+* **mise:** update tool cosign (3.1.5 → 3.1.6) ([#531](https://github.com/home-operations/kromgo/issues/531)) ([2c84ca7](https://github.com/home-operations/kromgo/commit/2c84ca7b4ceed0b04a298bcbcedd0330af96f449))
+* **mise:** update tool github:oxc-project/oxc (0.75.0 → 0.78.0) ([#516](https://github.com/home-operations/kromgo/issues/516)) ([cf57616](https://github.com/home-operations/kromgo/commit/cf5761643bf29d57a5e3b089fed0c636356b9ef0))
+* **mise:** update tool github:oxc-project/oxc (0.78.0 → 0.79.0) ([#518](https://github.com/home-operations/kromgo/issues/518)) ([863f7a9](https://github.com/home-operations/kromgo/commit/863f7a9da1fba1d8c70b43b4ff8f1eb702aaa4e3))
+* **mise:** update tool github:oxc-project/oxc (0.79.0 → 0.80.0) ([#527](https://github.com/home-operations/kromgo/issues/527)) ([ba17edd](https://github.com/home-operations/kromgo/commit/ba17edd74ad22714cb76f731bd41662373b7d345))
+* **mise:** update tool github:oxc-project/oxc (0.80.0 → 0.81.0) ([#538](https://github.com/home-operations/kromgo/issues/538)) ([9fd483f](https://github.com/home-operations/kromgo/commit/9fd483fb8fed82c8ae7599694ee8776204b1232e))
+* **mise:** update tool go (1.27.3 → 1.27.4) ([#505](https://github.com/home-operations/kromgo/issues/505)) ([d002b5e](https://github.com/home-operations/kromgo/commit/d002b5e8c32366be9fb9e21acf63c704dd5985ce))
+* **mise:** update tool go:golang.org/x/vuln/cmd/govulncheck (1.9.0 → v1.10.0) ([#515](https://github.com/home-operations/kromgo/issues/515)) ([be240ee](https://github.com/home-operations/kromgo/commit/be240ee3b711462241e0f439311e5a7c431ac34e))
+* **mise:** update tool helm (4.3.1 → 4.3.2) ([#509](https://github.com/home-operations/kromgo/issues/509)) ([65ea54e](https://github.com/home-operations/kromgo/commit/65ea54e952e6c70a2c1a0ee10c9296f3b01e9425))
+* **mise:** update tool helm-docs (1.14.2 → 1.15.0) ([#539](https://github.com/home-operations/kromgo/issues/539)) ([5d3ec63](https://github.com/home-operations/kromgo/commit/5d3ec630e76c924a6a76936f54814f7b57c029fe))
+* **mise:** update tool helm-docs (1.15.0 → 1.15.1) ([#540](https://github.com/home-operations/kromgo/issues/540)) ([ddf622b](https://github.com/home-operations/kromgo/commit/ddf622bcce0fd9adcef604f9521ab53a284c3f2e))
+* **mise:** update tool lefthook (2.2.2 → 2.2.3) ([#528](https://github.com/home-operations/kromgo/issues/528)) ([f819c21](https://github.com/home-operations/kromgo/commit/f819c21f5071ab81edc74b02297412d4896667e3))
+* **mise:** update tool lefthook (2.2.3 → 2.2.4) ([#532](https://github.com/home-operations/kromgo/issues/532)) ([7b325cc](https://github.com/home-operations/kromgo/commit/7b325ccaba47d5b75caa05537ade1db0cb78a266))
+* **mise:** update tool node (26.13.1 → v26.14.0) ([#537](https://github.com/home-operations/kromgo/issues/537)) ([8595035](https://github.com/home-operations/kromgo/commit/859503540135239ccb487e5272c5d512742786c3))
+* **mise:** update tool pnpm (12.18.0 → 12.20.0) ([#507](https://github.com/home-operations/kromgo/issues/507)) ([1d523d5](https://github.com/home-operations/kromgo/commit/1d523d5fdbd4c0c6ba4271c550d7409c9fa5c8da))
+* **mise:** update tool pnpm (12.20.0 → 12.21.0) ([#511](https://github.com/home-operations/kromgo/issues/511)) ([baa95ef](https://github.com/home-operations/kromgo/commit/baa95efdbba705df02fa941466e3edfd03052375))
+* **mise:** update tool pnpm (12.21.0 → 12.22.0) ([#521](https://github.com/home-operations/kromgo/issues/521)) ([fbaaada](https://github.com/home-operations/kromgo/commit/fbaaadac02b3e79da2f2c12577cac90b02487f2d))
+* **mise:** update tool pnpm (12.23.0 → 12.25.1) ([#534](https://github.com/home-operations/kromgo/issues/534)) ([247a0b9](https://github.com/home-operations/kromgo/commit/247a0b9829adca0145f22d7472b3cd99b2d5da1e))
+* **mise:** update tool pnpm (12.25.1 → 12.26.0) ([#542](https://github.com/home-operations/kromgo/issues/542)) ([fc823a7](https://github.com/home-operations/kromgo/commit/fc823a7fff1011617f04d7787b082a5388695cf0))
+* **mise:** update tool zizmor (1.33.0 → 1.33.1) ([#526](https://github.com/home-operations/kromgo/issues/526)) ([18471fc](https://github.com/home-operations/kromgo/commit/18471fc8beb430326b39c5490311365f25513483))
+* **npm:** update dependency marked (18.2.0 → 18.2.1) ([#512](https://github.com/home-operations/kromgo/issues/512)) ([d364f93](https://github.com/home-operations/kromgo/commit/d364f939749cb0148cf0da743ddf556804ba6d88))
+* **npm:** update dependency marked (18.2.1 → 18.3.0) ([#523](https://github.com/home-operations/kromgo/issues/523)) ([702f6cf](https://github.com/home-operations/kromgo/commit/702f6cf5715229624d21775e134d593021b9254d))
+* **npm:** update dependency marked (18.3.0 → 18.4.0) ([#536](https://github.com/home-operations/kromgo/issues/536)) ([eea4369](https://github.com/home-operations/kromgo/commit/eea43699f415b57ba73415a0175cfd491095944d))
+* **npm:** update dependency simple-icons (16.37.0 → 16.38.0) ([#510](https://github.com/home-operations/kromgo/issues/510)) ([6d55763](https://github.com/home-operations/kromgo/commit/6d5576333caa7d89ba4a5e8e09fca2012b3b363d))
+* **npm:** update dependency simple-icons (16.38.0 → 16.38.1) ([#520](https://github.com/home-operations/kromgo/issues/520)) ([e59d32a](https://github.com/home-operations/kromgo/commit/e59d32ad40796486668e2d95c5e9bab47b5e1c8a))
+* **npm:** update dependency simple-icons (16.38.1 → 16.39.0) ([#533](https://github.com/home-operations/kromgo/issues/533)) ([10782e8](https://github.com/home-operations/kromgo/commit/10782e815752bc2108dab1934f9d340b76d9bda6))
+
 ## [0.16.4](https://github.com/home-operations/kromgo/compare/0.16.3...0.16.4) (2026-11-13)
 
 
