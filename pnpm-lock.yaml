@@ -24,8 +24,8 @@ importers:
         specifier: 18.4.0
         version: 18.4.0
       simple-icons:
-        specifier: 16.39.0
-        version: 16.39.0
+        specifier: 16.40.0
+        version: 16.40.0
 
 packages:
 
@@ -47,8 +47,8 @@ packages:
     engines: {node: '>= 20'}
     hasBin: true
 
-  simple-icons@16.39.0:
-    resolution: {integrity: sha512-LHSABBcOUtTnBTclT0cNigYQkcYrJQONMD3E3FTIfkg3i2BOH7y8U8dYJapwxODMLgK5QRNlmKGzLZF1gLE6mQ==}
+  simple-icons@16.40.0:
+    resolution: {integrity: sha512-mR75mzXiX1woDbERaCYfDOn9/AuneWb0c4N+fLjqi5foLEz7HT4nYJfXZD1p8qwbFRVYvMAGHkc7ME4TnDCQyA==}
     engines: {node: '>=0.12.18'}
 
 snapshots:
@@ -63,4 +63,4 @@ snapshots:
 
   marked@18.4.0: {}
 
-  simple-icons@16.39.0: {}
+  simple-icons@16.40.0: {}
