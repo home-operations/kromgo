@@ -21,7 +21,7 @@ node = "26.15.0"
 pnpm = "12.29.0"
 "github:oxc-project/oxc" = { version = "0.83.0", version_prefix = "oxfmt_v", matching_regex = "^oxfmt-", rename_exe = "oxfmt" }
 zizmor = "1.33.1"
-helm-docs = "1.15.1"
+helm-docs = "1.16.0"
 yq = "4.55.1"
 
 # Vendor the npm packages and build the embedded assets. sources/outputs make this a
